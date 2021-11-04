@@ -17,11 +17,13 @@
 	],
 	"types": [
 		{
-            "identifier": {
-                "identifier": "ilx_0739406",
-                "identifierSource":"http://uri.interlex.org/ilx_0739406"
-            },
-		  	"value": "trarmationscriptomics"
+			"information": {
+	            "identifier": {
+    	            "identifier": "ilx_0739406",
+        	        "identifierSource":"http://uri.interlex.org/ilx_0739406"
+           	 	},
+		  		"value": "transcriptomics"
+			}
 		}
 	],
 	"title": "NIH Blueprint Non-Human Primate Atlas",
