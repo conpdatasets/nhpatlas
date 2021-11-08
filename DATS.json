@@ -17,8 +17,10 @@
 	],
 	"types": [
 		{
-			"value": "transcriptomics",
-        	"valueIRI":"http://uri.interlex.org/ilx_0739406"
+			"information": {
+				"value": "transcriptomics",
+    	    	"valueIRI":"http://uri.interlex.org/ilx_0739406"
+			}
 		}
 	],
 	"title": "NIH Blueprint Non-Human Primate Atlas",
