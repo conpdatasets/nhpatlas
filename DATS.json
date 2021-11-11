@@ -52,8 +52,8 @@
 	"isAbout": [
 		{
 			"identifier": {
-				"identifier": "9483",
-				"identifierSource":"https://www.ncbi.nlm.nih.gov/taxonomy/9483"
+				"identifier": "https://www.ncbi.nlm.nih.gov/taxonomy/9483",
+				"identifierSource": "NCBI Taxonomy Database"
 			},
 			"name":"Callithrix jacchus"
 		}
