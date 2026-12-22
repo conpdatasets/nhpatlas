@@ -4,7 +4,7 @@
 		"identifierSource": "DOI"
 	},
 	"version": "1.0.0",
-	"privacy": "public open",
+	"privacy": "open",
 	"licenses": [
 		{
 			"name": "https://alleninstitute.org/legal/terms-use/"
@@ -37,7 +37,7 @@
 			"dates": [
 				{
 					"type": {
-						"value":"Primary reference publication date"
+						"value":"publication date"
 					},
 					"date": "2012-11-27 00:00:00"
 				}
@@ -52,8 +52,8 @@
 	"isAbout": [
 		{
 			"identifier": {
-				"identifier": "9483",
-				"identifierSource":"https://www.ncbi.nlm.nih.gov/taxonomy/9483"
+				"identifier": "https://www.ncbi.nlm.nih.gov/taxonomy/9483",
+				"identifierSource": "NCBI Taxonomy Database"
 			},
 			"name":"Callithrix jacchus"
 		}
@@ -69,8 +69,8 @@
 	"distributions": [
 	        {
 			"formats": [
-				".cel",
-				".jpg",
+				"CEL",
+				"JPEG",
 				"DICOM"
             		],
 			"size" : 7,
@@ -78,13 +78,19 @@
             			"value": "GB"
 		        },
 			"access": {
-				"landingPage": "http://www.blueprintatlas.org/static/download/"
+				"landingPage": "http://www.blueprintatlas.org/static/download/",
+				"authorizations": [
+					{
+						"value": "public"
+					}
+				]
 			}
 		}
 	],
 	"keywords": [
 		{
-			"value" : "transcriptomics"
+            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 			"value" : "transcriptomics"
 		}
 	],
 	"hasPart": [
@@ -102,6 +108,98 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Normalised LMD microarray expression values + probe and sample metadata",
+			"distributions": [
+		        {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 744,
+			        "unit" : {
+        	    		"value": "MB"
+		    	   	},
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "36"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"keywords": [
+				{
+               	    "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/api/v2/well_known_file_download/298764404",
 				"description": "Zipped file archive"
@@ -121,6 +219,98 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Normalised macrodissection microarray expression values + probe and sample metadata",
+			"keywords": [
+				{
+       	            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 25,
+			        "unit" : {
+            			"value": "MB"
+			        },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "36"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/api/v2/well_known_file_download/298764384",
 				"description": "Zipped file archive"
@@ -140,6 +330,98 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Meta-information and URLs for downloading raw microarray files",
+			"keywords": [
+				{
+       	            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 1.67,
+		        	"unit" : {
+            			"value": "MB"
+			        },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "36"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/microarray/well_data_files.xml",
 				"description": "xml file"
@@ -159,9 +441,101 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Neuroanatomical guides for prenatal LMD sample isolation",
+			"keywords": [
+				{
+       	            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 1,
+			        "unit" : {
+            			"value": "KB"
+			        },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "24"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "145"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://download.alleninstitute.org/nhp/Prenatal_Macaque_LMD_Microarray/neuroanatomical_guides_for_LMD_sampling/",
-				"description": "Directory containing 144 .JPG files + 1 summary document"
+				"description": "Directory containing 144 JPEG files + 1 summary document"
 			}
 		},
 		{
@@ -178,6 +552,98 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Transcriptional architecture of the primate neocortex",
+			"keywords": [
+				{
+       	            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 52,
+			        "unit" : {
+            			"value": "KB"
+		    	    },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "36"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "229"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://download.alleninstitute.org/nhp/Transcriptional_Architecture_of_the_Primate_Neocortex/",
 				"description": "Directory containing 226 .CEL files + 3 summary/metadata documents"
@@ -197,12 +663,103 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 1",
+			"keywords": [
+				{
+					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+	           		],
+					"size" : 4.5,
+		    	    "unit" : {
+            			"value": "MB"
+		        	},
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/api/v2/well_known_file_download/147139113",
 				"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 1"
 			}
 		},
-{
+		{
 			"title":"14447_MRI.zip",
 			"creators": [
 				{
@@ -216,12 +773,104 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 2",
+			"keywords": [
+				{
+               	    "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 4.0,
+			        "unit" : {
+            			"value": "MB"
+		    	    },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/api/v2/well_known_file_download/147139119",
 				"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 2"
 			}
 		},
-{
+		{
 			"title":"14868_MRI.zip",
 			"creators": [
 				{
@@ -235,6 +884,98 @@
 					}
 				}
 			],
+			"licenses": [
+				{
+					"name": "https://alleninstitute.org/legal/terms-use/"
+				}
+			],
+			"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 3",
+			"keywords": [
+				{
+       	            "valueIRI":"http://uri.interlex.org/ilx_0739406",
+ 					"value" : "transcriptomics"
+				}
+			],
+			"distributions": [
+	    	    {
+					"formats": [
+						"CEL",
+						"JPEG",
+						"DICOM"
+            		],
+					"size" : 4.2,
+			        "unit" : {
+            			"value": "MB"
+		    	    },
+					"access": {
+						"landingPage": "http://www.blueprintatlas.org/static/download/",
+						"authorizations": [
+							{
+								"value": "public"
+							}
+						]
+					}
+				}
+			],
+			"extraProperties": [
+				{
+					"category": "CONP_status",
+					"values": [
+						{
+							"value": "external"
+						}
+					]
+				},
+				{
+					"category": "origin_institution",
+					"values": [
+						{
+							"value": "The Allen Institute for Brain Science"
+						}
+					]
+				},
+				{
+					"category": "origin_city",
+					"values": [
+						{
+							"value": "Seattle"
+						}
+					]
+				},
+				{
+					"category": "origin_province",
+					"values": [
+						{
+							"value": "Washington"
+						}
+					]
+				},
+				{
+					"category": "origin_country",
+					"values": [
+						{
+							"value": "USA"
+						}
+					]
+				},
+				{
+					"category": "subjects",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				},
+				{
+					"category": "files",
+					"values": [
+						{
+							"value": "1"
+						}
+					]
+				}
+			],
+			"version": "1.0.0",
 			"storedIn": {
 				"name": "http://blueprintnhpatlas.org/api/v2/well_known_file_download/147139125",
 				"description": "Zipped cerebral MRI images from adult (48 months) rhesus macaque, specimen 3"
@@ -255,6 +996,46 @@
 			"values": [
 				{
 					"value": "external"
+				}
+			]
+		},
+		{
+			"category": "origin_institution",
+			"values": [
+				{
+					"value": "The Allen Institute for Brain Science"
+				}
+			]
+		},
+		{
+			"category": "origin_city",
+			"values": [
+				{
+					"value": "Seattle"
+				}
+			]
+		},
+		{
+			"category": "origin_province",
+			"values": [
+				{
+					"value": "Washington"
+				}
+			]
+		},
+		{
+			"category": "origin_country",
+			"values": [
+				{
+					"value": "USA"
+				}
+			]
+		},
+		{
+			"category": "subjects",
+			"values": [
+				{
+					"value": "36"
 				}
 			]
 		},
